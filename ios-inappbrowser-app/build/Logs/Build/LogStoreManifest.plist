@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>13</integer>
+	<key>logs</key>
+	<dict>
+		<key>25E1A5A2-4E56-45E6-A38B-FFA0B4C70048</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>25E1A5A2-4E56-45E6-A38B-FFA0B4C70048.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>ios-inappbrowser-app project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>ios-inappbrowser-app</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project ios-inappbrowser-app with scheme ios-inappbrowser-app</string>
+			<key>timeStartedRecording</key>
+			<real>818521019.84232199</real>
+			<key>timeStoppedRecording</key>
+			<real>818521024.56464601</real>
+			<key>title</key>
+			<string>Building project ios-inappbrowser-app with scheme ios-inappbrowser-app</string>
+			<key>uniqueIdentifier</key>
+			<string>25E1A5A2-4E56-45E6-A38B-FFA0B4C70048</string>
+		</dict>
+		<key>6C9101C2-DCF4-464D-9CB9-621C42428608</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>6C9101C2-DCF4-464D-9CB9-621C42428608.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>ios-inappbrowser-app project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>ios-inappbrowser-app</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project ios-inappbrowser-app with scheme ios-inappbrowser-app</string>
+			<key>timeStartedRecording</key>
+			<real>818521765.38874197</real>
+			<key>timeStoppedRecording</key>
+			<real>818521769.875543</real>
+			<key>title</key>
+			<string>Building project ios-inappbrowser-app with scheme ios-inappbrowser-app</string>
+			<key>uniqueIdentifier</key>
+			<string>6C9101C2-DCF4-464D-9CB9-621C42428608</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

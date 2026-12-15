@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'ios-inappbrowser-app' in project 'ios-inappbrowser-app' (no dependencies)
