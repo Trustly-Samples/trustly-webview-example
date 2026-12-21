@@ -6,6 +6,7 @@ plugins {
 android {
     namespace 'net.trustly.inappbrowserandroid'
     compileSdk 33
+    buildToolsVersion "34.0.0"
 
     defaultConfig {
         applicationId "net.trustly.inappbrowserandroid"
