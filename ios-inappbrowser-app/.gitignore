@@ -1,0 +1,11 @@
+.DS_Store
+.bundle
+
+**/xcuserdata
+*.pbxuser
+*.mode1v3
+
+# Xcode build output / derived data
+build/
+DerivedData/
+*.xcuserstate
